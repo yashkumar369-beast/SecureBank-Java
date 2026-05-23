@@ -1,4 +1,4 @@
-# SecureBankingSystem-Java
+# SecureBank-Java
 
 A simple banking system built in Java using Object-Oriented Programming concepts.
 
